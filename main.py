@@ -7,8 +7,9 @@ morning, so the program sticks the same note every run, byte for byte.
 import os
 
 NOTE = (
-    "Morning! Good socks in the top drawer, kettle's on, and the "
-    "mirror's been instructed to flatter you. — Past You"
+    "Morning, superstar. Socks in top drawer, kettle on, and the "
+    "mirror's been bribed with toothpaste to say you look fantastic. "
+    "— Past You"
 )
 
 
